@@ -16,7 +16,7 @@ Artigo do Sifter para a **Research Synthesis Methods** (Cambridge University Pre
 
 - Estrato: **A1** no ciclo 2025-2028 da Área 02 (percentil 97, estimativa do QualisComp lida em 11/11/2026).
 - Levantamento de veículos e requisitos: `01-Projects/SifterAI/SifterAI - Mapa de periodicos para o artigo (2026-11-11).md` no vault.
-- Código da ferramenta: `../sifter-ai` (v3.21.1, commit `75fde9f`).
+- Código da ferramenta: `../../sifter-ai` (v3.21.1, commit `75fde9f`).
 
 ## Como compilar
 
@@ -45,7 +45,7 @@ Menu → Main document = `main.tex`, compilador **LaTeX** (latexmk, o padrão). 
 ## Pendências que travam a submissão
 
 1. **E1 (300 pares cegos)** não executado. Sem ele o artigo é descrição de software. Arquivos já existem em `01-Projects/SifterAI/artigo/medicoes/` (`amostra-cega-300.csv`, `gabarito-300.csv`).
-2. **Licença**: `../sifter-ai` não tem arquivo `LICENSE`. A RSM exige licença OSI aprovada no repositório.
+2. **Licença**: `../../sifter-ai` não tem arquivo `LICENSE`. A RSM exige licença OSI aprovada no repositório.
 3. **Repositório público**: confirmar que `github.com/fgscaglioni/sifter-ai` está acessível sem login.
 4. **APC**: £1.960 / US$ 2.740, com pedido de waiver na submissão.
 5. **ORCID** do autor correspondente.

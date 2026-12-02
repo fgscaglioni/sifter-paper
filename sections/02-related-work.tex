@@ -39,6 +39,30 @@ guidance for manuscripts testing generative AI now specifies the minimum:
 documented prompts, established metrics, external validation, seeds, model
 versions and access dates, and public data and code \autocite{Farotimi_2025}.
 
+\begin{table}[htbp]
+\centering
+\small
+\caption{Feature comparison: what each tool does that the others do not}
+\label{tab:compare}
+\begin{tabular}{@{}p{0.42\textwidth}p{0.20\textwidth}p{0.26\textwidth}@{}}
+\toprule
+Feature & Sifter & Others \\
+\midrule
+Blind validation with $\kappa$ and CI in the tool & Yes & No \\
+
+Provider and model recorded per decision & Yes & No (proprietary) \\
+
+Automated LLM decision with justification & Yes & Partial \\
+
+Active-learning queue with seeds & No & ASReview, Rayyan \\
+
+Validated risk-of-bias instrument & No & Rayyan, Covidence \\
+
+Open source, self-hostable & Yes & ASReview only \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \subsection{What is missing}
 
 Three things, in our reading. First, a deployment description: most LLM
